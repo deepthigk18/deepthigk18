@@ -1,6 +1,6 @@
 import ollama
 
-messages=[{"role":"system","content":"you are a good assistant"}]
+messages=[{"role":"system","content":"you are experience assistant"}]
 model_name="llama3.2:latest"
 
 while True:
