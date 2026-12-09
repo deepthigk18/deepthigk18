@@ -4,6 +4,6 @@ model_name="llama3.2:latest"
 
 llm=ChatOllama(model=model_name)
 
-response=llm.invoke("give the best place in shivamogga district to visit")
+response=llm.invoke("what is artificial intelligence?")
 
 print(response)
